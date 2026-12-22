@@ -1,0 +1,7 @@
+[
+  "test_flash_sale.py::test_bang_trong",
+  "test_flash_sale.py::test_chen_giua",
+  "test_flash_sale.py::test_chen_len_dau_va_cuoi",
+  "test_flash_sale.py::test_cung_gia_dung_sau",
+  "test_flash_sale.py::test_ngau_nhien"
+]
